@@ -1,0 +1,8 @@
+flask
+flask-cors
+mysql-connector-python
+pymongo
+redis
+gunicorn
+werkzeug
+python-dotenv
